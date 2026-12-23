@@ -50,6 +50,7 @@ jobs:
              cp srv/www/htdocs/container-root/index.html /var/www/html/container-root
              mkdir -p /var/www/html/container-root/frontend_latest
              mkdir -p  /var/www/html/container-root/api/camera_proxy
+             mkdir -p /var/www/html/container-root/C8A921A2E
              echo "TEST" > /var/www/html/container-root/api/camera_proxy/camera.just_a_cam
              echo "TEST" > /var/www/html/container-root/lovelace
              echo "console.log("test");" > /var/www/html/container-root/frontend_latest/test.js
@@ -57,6 +58,7 @@ jobs:
              echo "console.log("test");" > /var/www/html/container-root/frontend_latest/13255.4EVdx_9MOD4.js
              echo "console.log("test");" > /var/www/html/container-root/frontend_latest/11203.hgzrYFbg5F4.js
              echo "console.log("test");" > /var/www/html/container-root/sw-modern.js
+             echo "{}" > /var/www/html/container-root/C8A921A2E/test.json
       - name: Tune configs in '/etc/nginx'
         run: |
              sed -i "s/include vhosts.d\/\*\.conf/# include vhosts.d\/\*\.conf/" /etc/nginx/nginx.conf

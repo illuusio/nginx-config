@@ -370,7 +370,7 @@ GET https://localhost:8443/testing.js
 HTTP 200
 
 [Asserts]
-header "Content-Type" == "application/javascript; charset=utf-8"
+header "Content-Type" == "text/javascript"
 header "Cache-Control" == "max-age: 86400, public, must-revalidate, no-transform"
 body contains "testing"
 
@@ -672,12 +672,12 @@ header "Content-Type" == "image/webp"
 header "Cache-Control" == "max-age: 259200, public, must-revalidate, no-transform"
 body contains "testing"
 
-# Test with testing.ico - image/x-icon - ico
+# Test with testing.ico - image/vnd.microsoft.icon - ico
 GET https://localhost:8443/testing.ico
 HTTP 200
 
 [Asserts]
-header "Content-Type" == "image/x-icon"
+header "Content-Type" == "image/vnd.microsoft.icon"
 header "Cache-Control" == "max-age: 259200, public, must-revalidate, no-transform"
 body contains "testing"
 
@@ -690,12 +690,12 @@ header "Content-Type" == "image/x-jng"
 header "Cache-Control" == "max-age: 259200, public, must-revalidate, no-transform"
 body contains "testing"
 
-# Test with testing.bmp - image/x-ms-bmp - bmp
+# Test with testing.bmp - image/bmp - bmp
 GET https://localhost:8443/testing.bmp
 HTTP 200
 
 [Asserts]
-header "Content-Type" == "image/x-ms-bmp"
+header "Content-Type" == "image/bmp"
 header "Cache-Control" == "max-age: 259200, public, must-revalidate, no-transform"
 body contains "testing"
 
@@ -779,12 +779,12 @@ header "Content-Type" == "text/x-component; charset=utf-8"
 header "Cache-Control" == "max-age: 259200, public, must-revalidate, no-transform"
 body contains "testing"
 
-# Test with testing.xml - text/xml - xml
+# Test with testing.xml - application/xml - xml
 GET https://localhost:8443/testing.xml
 HTTP 200
 
 [Asserts]
-header "Content-Type" == "text/xml; charset=utf-8"
+header "Content-Type" == "application/xml"
 header "Cache-Control" not exists
 body contains "testing"
 

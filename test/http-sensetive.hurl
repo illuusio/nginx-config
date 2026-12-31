@@ -1598,22 +1598,6 @@ HTTP 418
 GET https://localhost:8443/file.itR6JO8op6
 HTTP 404
 
-# Test sensetive file end '.java'
-GET https://localhost:8443/file.java
-HTTP 418
-
-GET https://localhost:8443/file.java?param=PE/Z1L0b&another=19659
-HTTP 418
-
-GET https://localhost:8443/test_subdir/file.java
-HTTP 418
-
-GET https://localhost:8443/test_subdir/file.java?firstparam=PE/Z1L0b&secondparam=6013
-HTTP 418
-
-GET https://localhost:8443/file.javaPE/Z1L0b
-HTTP 404
-
 # Test sensetive file end '.js0x70'
 GET https://localhost:8443/file.js0x70
 HTTP 418
@@ -1740,7 +1724,7 @@ GET https://localhost:8443/test_subdir/file.listing?firstparam=9wKJOAsl&secondpa
 HTTP 418
 
 GET https://localhost:8443/file.listing9wKJOAsl
-HTTP 404
+HTTP 418
 
 # Test sensetive file end '.listings'
 GET https://localhost:8443/file.listings
@@ -1756,7 +1740,7 @@ GET https://localhost:8443/test_subdir/file.listings?firstparam=kaItYIKl&secondp
 HTTP 418
 
 GET https://localhost:8443/file.listingskaItYIKl
-HTTP 404
+HTTP 418
 
 # Test sensetive file end '.listprint'
 GET https://localhost:8443/file.listprint

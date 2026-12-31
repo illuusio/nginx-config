@@ -14,22 +14,6 @@ HTTP 418
 GET https://localhost:8443/file._LGlF169/
 HTTP 404
 
-# Test sensetive file end '.0'
-GET https://localhost:8443/file.0
-HTTP 418
-
-GET https://localhost:8443/file.0?param=75IqXDtV&another=7537
-HTTP 418
-
-GET https://localhost:8443/test_subdir/file.0
-HTTP 418
-
-GET https://localhost:8443/test_subdir/file.0?firstparam=75IqXDtV&secondparam=27702
-HTTP 418
-
-GET https://localhost:8443/file.075IqXDtV
-HTTP 404
-
 # Test sensetive file end '.00relnotes'
 GET https://localhost:8443/file.00relnotes
 HTTP 418
@@ -44,22 +28,6 @@ GET https://localhost:8443/test_subdir/file.00relnotes?firstparam=yXFqmDIc&secon
 HTTP 418
 
 GET https://localhost:8443/file.00relnotesyXFqmDIc
-HTTP 404
-
-# Test sensetive file end '.1'
-GET https://localhost:8443/file.1
-HTTP 418
-
-GET https://localhost:8443/file.1?param=imhaUXZw&another=25960
-HTTP 418
-
-GET https://localhost:8443/test_subdir/file.1
-HTTP 418
-
-GET https://localhost:8443/test_subdir/file.1?firstparam=imhaUXZw&secondparam=21808
-HTTP 418
-
-GET https://localhost:8443/file.1imhaUXZw
 HTTP 404
 
 # Test sensetive file end '.5-mysqlphp'

@@ -61,7 +61,7 @@ types {
 
     audio/aac                                                                        aac;
     audio/midi                                                                       kar;
-    audio/midi                                                                       mid,  midi;
+    audio/midi                                                                       mid midi;
     audio/mpeg                                                                       mp3;
     audio/ogg                                                                        oga ogg opus;
     audio/wav                                                                        wav;
@@ -101,7 +101,7 @@ types {
     text/x-component                                                                 htc;
 
     video/3gpp2                                                                      3g2;
-    video/3gpp                                                                       3gp,3gpp;
+    video/3gpp                                                                       3gp 3gpp;
     video/mp2t                                                                       ts;
     video/mp4                                                                        mp4;
     video/mpeg                                                                       mpeg mpg;
